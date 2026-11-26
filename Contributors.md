@@ -20,6 +20,7 @@ cesaloz
 - [andislop](https://github.com/andislop)xz
 - [Danielings](https://github.com/Danielings) ✌
 - [UdinBebek]()
+- [Danielys Marchan](https://github.com/daniarymarch1310-code)
 - [cesarcastdj](https://github.com/cesarcastdj) ✨
 - [ruthoropeza03](https://github.com/ruthoropeza03)
 - [michiveruska](https://github.com/michiveruska)
